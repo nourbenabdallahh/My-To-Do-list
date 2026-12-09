@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My TO DO</title>
+    <link rel="stylesheet" href="proj.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <div>
+                <h1>My TO-DO LIST Planner!</h1>
+                <p>Organise tes tâches et atteins tes objectifs !</p>
+            </div>
+
+            <div class="profile">N</div>
+        </header>
+
+        <section class="stats">
+
+            <div class="stat-card">
+                <h3>Total Tasks</h3>
+                <p id="total">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Completed</h3>
+                <p id="completed">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Progress</h3>
+                <p id="progress">0%</p>
+            </div>
+
+        </section>
+
+        <section class="add-section">
+
+            <h2>Add a new task</h2>
+
+            <div class="form">
+
+                <input type="text" id="taskInput"
+                    placeholder="Enter your task...">
+
+
+               <label for="taskNote">Task Note</label>
+<textarea id="taskNote" placeholder="Write your note here..."></textarea>
+
+                <select id="priority">
+                    <option value="Low">Low priority</option>
+                    <option value="Medium">Medium priority</option>
+                    <option value="High">High priority</option>
+                </select>
+
+                <button id="addBtn">+ Add Task</button>
+
+            </div>
+
+        </section>
+
+        <section class="board">
+
+            <div class="column">
+                <h2>To Do</h2>
+                <div id="todo" class="task-list"></div>
+            </div>
+
+            <div class="column">
+                <h2>In Progress</h2>
+                <div id="doing" class="task-list"></div>
+            </div>
+
+            <div class="column">
+                <h2>Done</h2>
+                <div id="done" class="task-list"></div>
+            </div>
+
+        </section>
+
+        <footer>
+            <p>Created by Nour Ben Abdallah</p>
+        </footer>
+
+    </div>
+
+    <script src="proj.js"></script>
+
+</body>
+</html>
